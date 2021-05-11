@@ -2,6 +2,9 @@ This program contains utilities used to work with slope fields.
 
 Program Name: `SLOPEFLD`
 
+# Table of Contents
+1. [How to Run](#how-to-run)
+
 # How to Run
 1. Press the `prgm` button on your calculator. Navigate to `SLOPEFLD` and select it.
 
