@@ -9,6 +9,7 @@ Program Name: `SLOPEFLD`
   - [Run](#run)
 - [Recall Slope Field](#recall-slope-field)
 - [Get Slope at Point](#get-slope-at-point)
+- [Restore Data](#restore-data)
 
 # How to Run
 1. Press the `prgm` button on your calculator. Navigate to `SLOPEFLD` and select it.
@@ -85,3 +86,12 @@ This uses the derivative stored in Y1 and calculates the slope at a single point
 4. When you press `enter`, the slope for that point will be displayed.
 
 ![Capture13-1620922239099](https://user-images.githubusercontent.com/47395245/118153754-3e0eba00-b3e4-11eb-93a5-6081a3a8d4ad.png)
+
+# Restore Data
+Restores your graph settings and y= equations if an error occurs when the program is running.
+
+1. Run the program using the steps in [How to Run](#how-to-run). Select menu option 4 (Restore Data).
+
+![Capture14-1620922391827](https://user-images.githubusercontent.com/47395245/118154052-9776e900-b3e4-11eb-8b7d-255dcbb820c7.png)
+
+2. When you press enter, your graph settings and y= values will be restored. If you've run [generate slope field](#generating-a-slope-field) or [recall slope field](#recall-slope-field) again since your graph settings and y= values were changed, this will not work as your original values will have been overwritten by the blank values.
