@@ -67,6 +67,8 @@ Variable ignores allow the program to circumvent divide by 0 errors. Unfortunate
 
 ![Capture17-1620923060471](https://user-images.githubusercontent.com/47395245/118155351-27696280-b3e6-11eb-9e16-4b6161760881.png)
 
+In the slope matrix (`[A]`), the skipped values will be left as 0.
+
 Note: If you encounter a divide by 0 error when trying to run the program, set either Y or X to a value other than the ignore before running the program. Set Y if the ignore is Y and X if the ignore is X.
 
 ![Capture16-1620923019306](https://user-images.githubusercontent.com/47395245/118155275-0dc81b00-b3e6-11eb-890d-258debc0f3c1.png)
